@@ -1,0 +1,192 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f6f8;
+}
+
+header {
+  background: #0a3d62;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #ffd32a;
+}
+
+.hero {
+  background: linear-gradient(#1e90ff,#0a3d62);
+  color: white;
+  text-align: center;
+  padding: 80px;
+}
+
+.btn, button {
+  background: #ffd32a;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.product-card, .form-box {
+  background: white;
+  width: 60%;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 200px;
+}
+
+.price {
+  font-size: 22px;
+  color: #e84118;
+}
+
+input, textarea {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+footer {
+  background: #0a3d62;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background: #ffffff;
+    width: 260px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.brand {
+    color: #555;
+    font-size: 14px;
+}
+
+.price {
+    margin-top: 10px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.discount {
+    color: red;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.new-price {
+    font-size: 20px;
+    color: green;
+    font-weight: bold;
+}
+
+button {
+    background-color: #007BFF;
+    color: white;
+    padding: 10px;
+    border: none;
+    margin-top: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    background: linear-gradient(to right, #007BFF, #00c6ff);
+    color: white;
+}
+
+.hero img {
+    width: 300px;
+    border-radius: 20px;
+    margin-right: 40px;
+    transition: transform 0.5s;
+}
+
+.hero img:hover {
+    transform: scale(1.1);
+}
+
+.hero-text h2 {
+    font-size: 32px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    background: white;
+    color: #007BFF;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.offer {
+    text-align: center;
+    padding: 30px;
+    background-color: #fff3cd;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.feature-card {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
